@@ -1,95 +1,91 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "account_id": "17841422351662463",
   "stories": [
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-29/story-1-arch-pyrite-lapis-peacock-frame-capsule-shape.jpg",
-      "slug": "pyrite-lapis-peacock-frame-capsule-shape",
-      "name": "Pyrite Peacock Frame for Prosperity and Protection",
-      "price": 701,
-      "mrp": 1200,
-      "url": "https://astroaarambh.store/products/pyrite-lapis-peacock-frame-capsule-shape",
-      "design": "arch:1"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-29/story-2-magazine-dark-green-gold-detail-women-s-success-leather-wal.jpg",
-      "slug": "dark-green-gold-detail-women-s-success-leather-wallet",
-      "name": "Dark Green Gold-Detail Women’s Success Leather Wallet",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-1-minimal-money-magnet-ladies-purse.jpg",
+      "slug": "money-magnet-ladies-purse",
+      "name": "Money Magnet Wallet for Women | Emerald Green | 808 520 741",
       "price": 490,
-      "mrp": 750,
-      "url": "https://astroaarambh.store/products/dark-green-gold-detail-women-s-success-leather-wallet",
-      "design": "magazine:2"
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/money-magnet-ladies-purse",
+      "design": "minimal:2"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-29/story-3-polaroid-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-2-boldsale-cancer-zodiac-bracelet.jpg",
+      "slug": "cancer-zodiac-bracelet",
+      "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
+      "price": 450,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
+      "design": "boldsale:2"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-3-editorial-money-magnet-gents-wallet.jpg",
+      "slug": "money-magnet-gents-wallet",
+      "name": "Money Magnet Wallet for Men | Forest Green Wealth Wallet",
+      "price": 400,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/money-magnet-gents-wallet",
+      "design": "editorial:1"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-4-checklist-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
       "slug": "money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
       "name": "Prosperity Boosting Pyrite Pyramid",
       "price": 450,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-      "design": "polaroid:0"
+      "design": "checklist:0"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-29/story-4-cosmic-dark-green-zibu-wealth-symbol-womens-sling-bag.jpg",
-      "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "name": "Dark Green Zibu Wealth Symbol Women’s Sling Bag",
-      "price": 800,
-      "mrp": 1250,
-      "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "design": "cosmic:1"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-29/story-5-glass-7-horses-on-raw-pyrite-frame.jpg",
-      "slug": "7-horses-on-raw-pyrite-frame",
-      "name": "7 Horses in Raw Pyrite Frame for Career Success",
-      "price": 301,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
-      "design": "glass:0"
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-5-polaroid-dark-green-gold-detail-women-s-success-leather-wal.jpg",
+      "slug": "dark-green-gold-detail-women-s-success-leather-wallet",
+      "name": "Dark Green Gold-Detail Women’s Success Leather Wallet",
+      "price": 490,
+      "mrp": 750,
+      "url": "https://astroaarambh.store/products/dark-green-gold-detail-women-s-success-leather-wallet",
+      "design": "polaroid:2"
     }
   ],
   "post": {
-    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-29/post-capricorn-bracelet-with-free-selenite-plate.jpg",
+    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/post-dark-green-zibu-wealth-sling-bag.jpg",
     "source": "ready-made",
-    "file": "Capricorn Bracelet with Free Selenite Plate.png",
-    "slug": "capricorn-zodiac-metal-bracelet-with-free-raw-selenite-plate",
-    "name": "Capricorn (मकर राशि) Metal Zodiac Bracelet with Free Raw Selenite Plate",
-    "price": 550,
-    "mrp": 999,
-    "url": "https://astroaarambh.store/products/capricorn-zodiac-metal-bracelet-with-free-raw-selenite-plate",
-    "rating": 4.5,
-    "reviews": 10,
-    "category": "zodiac-bracelet",
+    "file": "Dark Green Zibu Wealth Sling Bag.png",
+    "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
+    "name": "Dark Green Zibu Wealth Symbol Women's Sling Bag",
+    "price": 800,
+    "mrp": 1250,
+    "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
+    "rating": 4.6,
+    "reviews": 5,
+    "category": "bag",
     "benefits": [
-      "Builds Discipline & Determination",
-      "Enhances Focus & Productivity",
-      "Attracts Career Growth & Stability",
-      "Provides Protection & Positive Energy"
+      "Attracts Wealth & Abundance",
+      "Brings Good Luck & Opportunities",
+      "Supports Career & Financial Growth",
+      "Stylish, Spacious & Durable"
     ],
     "stones": [],
     "keywords": [
-      "Capricorn bracelet",
-      "Capricorn zodiac bracelet",
-      "Makar rashi bracelet",
-      "zodiac metal bracelet",
-      "selenite plate",
-      "birthday gift for Capricorn zodiac",
-      "Capricorn season Dec 22 - Jan 19"
+      "zibu symbol bag",
+      "sling bag for women",
+      "lucky bag",
+      "wealth symbol",
+      "808 520 741",
+      "gift for her"
     ],
     "hashtags": [
-      "capricorn",
-      "capricornzodiac",
-      "capricornseason",
-      "capricornbracelet",
-      "makarrashi",
-      "zodiacbracelet",
-      "zodiacsigns",
-      "horoscope",
-      "astrology",
-      "crystalbracelet",
-      "selenite",
-      "birthstone",
-      "giftideas"
+      "zibu",
+      "zibusymbol",
+      "slingbag",
+      "womensbag",
+      "luckycharm",
+      "808520741",
+      "wealthattraction",
+      "manifestation",
+      "giftforher",
+      "fashionindia"
     ]
   },
   "missing_photos": [],
