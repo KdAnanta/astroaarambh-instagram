@@ -1,91 +1,98 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "account_id": "17841422351662463",
   "stories": [
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-1-minimal-money-magnet-ladies-purse.jpg",
-      "slug": "money-magnet-ladies-purse",
-      "name": "Money Magnet Wallet for Women | Emerald Green | 808 520 741",
-      "price": 490,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/money-magnet-ladies-purse",
-      "design": "minimal:2"
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-1-cosmic-pyrite-lapis-peacock-frame-capsule-shape.jpg",
+      "slug": "pyrite-lapis-peacock-frame-capsule-shape",
+      "name": "Pyrite Peacock Frame for Prosperity and Protection",
+      "price": 701,
+      "mrp": 1200,
+      "url": "https://astroaarambh.store/products/pyrite-lapis-peacock-frame-capsule-shape",
+      "design": "cosmic:2"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-2-boldsale-cancer-zodiac-bracelet.jpg",
-      "slug": "cancer-zodiac-bracelet",
-      "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
-      "price": 450,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
-      "design": "boldsale:2"
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-2-checklist-dark-green-zibu-wealth-symbol-womens-sling-bag.jpg",
+      "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
+      "name": "Dark Green Zibu Wealth Symbol Women’s Sling Bag",
+      "price": 800,
+      "mrp": 1250,
+      "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
+      "design": "checklist:2"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-3-editorial-money-magnet-gents-wallet.jpg",
-      "slug": "money-magnet-gents-wallet",
-      "name": "Money Magnet Wallet for Men | Forest Green Wealth Wallet",
-      "price": 400,
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-3-arch-7-horses-on-raw-pyrite-frame.jpg",
+      "slug": "7-horses-on-raw-pyrite-frame",
+      "name": "7 Horses in Raw Pyrite Frame for Career Success",
+      "price": 301,
       "mrp": 700,
-      "url": "https://astroaarambh.store/products/money-magnet-gents-wallet",
-      "design": "editorial:1"
+      "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
+      "design": "arch:2"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-4-checklist-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
-      "slug": "money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-      "name": "Prosperity Boosting Pyrite Pyramid",
-      "price": 450,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-      "design": "checklist:0"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/story-5-polaroid-dark-green-gold-detail-women-s-success-leather-wal.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-4-glass-dark-green-gold-detail-women-s-success-leather-wal.jpg",
       "slug": "dark-green-gold-detail-women-s-success-leather-wallet",
       "name": "Dark Green Gold-Detail Women’s Success Leather Wallet",
       "price": 490,
       "mrp": 750,
       "url": "https://astroaarambh.store/products/dark-green-gold-detail-women-s-success-leather-wallet",
-      "design": "polaroid:2"
+      "design": "glass:2"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-5-magazine-cancer-zodiac-bracelet.jpg",
+      "slug": "cancer-zodiac-bracelet",
+      "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
+      "price": 450,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
+      "design": "magazine:0"
     }
   ],
   "post": {
-    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-11-30/post-dark-green-zibu-wealth-sling-bag.jpg",
+    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/post-virgo-zodiac-bracelet-in-gold-and-green.jpg",
     "source": "ready-made",
-    "file": "Dark Green Zibu Wealth Sling Bag.png",
-    "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
-    "name": "Dark Green Zibu Wealth Symbol Women's Sling Bag",
-    "price": 800,
-    "mrp": 1250,
-    "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
-    "rating": 4.6,
-    "reviews": 5,
-    "category": "bag",
+    "file": "Virgo Zodiac Bracelet in Gold and Green.png",
+    "slug": "virgo-zodiac-metal-bracelet-with-free-raw-selenite-plate",
+    "name": "Virgo (कन्या राशि) Metal Zodiac Bracelet with Carnelian and Milky Quartz",
+    "price": 550,
+    "mrp": 999,
+    "url": "https://astroaarambh.store/products/virgo-zodiac-metal-bracelet-with-free-raw-selenite-plate",
+    "rating": 4.8,
+    "reviews": 24,
+    "category": "zodiac-bracelet",
     "benefits": [
-      "Attracts Wealth & Abundance",
-      "Brings Good Luck & Opportunities",
-      "Supports Career & Financial Growth",
-      "Stylish, Spacious & Durable"
+      "Improves Focus & Decision-Making",
+      "Provides Protection & Emotional Stability",
+      "Supports Growth & Prosperity",
+      "Promotes Balance, Well-Being & Positive Energy"
     ],
-    "stones": [],
+    "stones": [
+      "Carnelian: boosts confidence, motivation & creativity",
+      "Milky Quartz: enhances clarity, calmness & focus"
+    ],
     "keywords": [
-      "zibu symbol bag",
-      "sling bag for women",
-      "lucky bag",
-      "wealth symbol",
-      "808 520 741",
-      "gift for her"
+      "Virgo bracelet",
+      "Virgo zodiac bracelet",
+      "Kanya rashi bracelet",
+      "zodiac metal bracelet",
+      "selenite plate",
+      "birthday gift for Virgo zodiac",
+      "Virgo season Aug 23 - Sep 22"
     ],
     "hashtags": [
-      "zibu",
-      "zibusymbol",
-      "slingbag",
-      "womensbag",
-      "luckycharm",
-      "808520741",
-      "wealthattraction",
-      "manifestation",
-      "giftforher",
-      "fashionindia"
+      "virgo",
+      "virgozodiac",
+      "virgoseason",
+      "virgobracelet",
+      "kanyarashi",
+      "zodiacbracelet",
+      "zodiacsigns",
+      "horoscope",
+      "astrology",
+      "crystalbracelet",
+      "selenite",
+      "birthstone",
+      "giftideas"
     ]
   },
   "missing_photos": [],
