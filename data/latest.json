@@ -1,90 +1,87 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "account_id": "17841422351662463",
   "stories": [
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-1-cosmic-pyrite-lapis-peacock-frame-capsule-shape.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-02/story-1-minimal-money-magnet-ladies-purse.jpg",
+      "slug": "money-magnet-ladies-purse",
+      "name": "Money Magnet Wallet for Women | Emerald Green | 808 520 741",
+      "price": 490,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/money-magnet-ladies-purse",
+      "design": "minimal:1"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-02/story-2-boldsale-money-magnet-gents-wallet.jpg",
+      "slug": "money-magnet-gents-wallet",
+      "name": "Money Magnet Wallet for Men | Forest Green Wealth Wallet",
+      "price": 400,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/money-magnet-gents-wallet",
+      "design": "boldsale:0"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-02/story-3-cosmic-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
+      "slug": "money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
+      "name": "Prosperity Boosting Pyrite Pyramid",
+      "price": 450,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
+      "design": "cosmic:0"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-02/story-4-polaroid-pyrite-lapis-peacock-frame-capsule-shape.jpg",
       "slug": "pyrite-lapis-peacock-frame-capsule-shape",
       "name": "Pyrite Peacock Frame for Prosperity and Protection",
       "price": 701,
       "mrp": 1200,
       "url": "https://astroaarambh.store/products/pyrite-lapis-peacock-frame-capsule-shape",
-      "design": "cosmic:2"
+      "design": "polaroid:1"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-2-checklist-dark-green-zibu-wealth-symbol-womens-sling-bag.jpg",
-      "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "name": "Dark Green Zibu Wealth Symbol Women’s Sling Bag",
-      "price": 800,
-      "mrp": 1250,
-      "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "design": "checklist:2"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-3-arch-7-horses-on-raw-pyrite-frame.jpg",
-      "slug": "7-horses-on-raw-pyrite-frame",
-      "name": "7 Horses in Raw Pyrite Frame for Career Success",
-      "price": 301,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
-      "design": "arch:2"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-4-glass-dark-green-gold-detail-women-s-success-leather-wal.jpg",
-      "slug": "dark-green-gold-detail-women-s-success-leather-wallet",
-      "name": "Dark Green Gold-Detail Women’s Success Leather Wallet",
-      "price": 490,
-      "mrp": 750,
-      "url": "https://astroaarambh.store/products/dark-green-gold-detail-women-s-success-leather-wallet",
-      "design": "glass:2"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/story-5-magazine-cancer-zodiac-bracelet.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-02/story-5-editorial-cancer-zodiac-bracelet.jpg",
       "slug": "cancer-zodiac-bracelet",
       "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
       "price": 450,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
-      "design": "magazine:0"
+      "design": "editorial:2"
     }
   ],
   "post": {
-    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-01/post-virgo-zodiac-bracelet-in-gold-and-green.jpg",
+    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-02/post-luxurious-libra-bracelet-gift-set.jpg",
     "source": "ready-made",
-    "file": "Virgo Zodiac Bracelet in Gold and Green.png",
-    "slug": "virgo-zodiac-metal-bracelet-with-free-raw-selenite-plate",
-    "name": "Virgo (कन्या राशि) Metal Zodiac Bracelet with Carnelian and Milky Quartz",
+    "file": "Luxurious Libra Bracelet Gift Set.png",
+    "slug": "libra-zodiac-metal-bracelet-with-free-raw-selenite-plate",
+    "name": "Libra (तुला राशि) Metal Zodiac Bracelet with Free Raw Selenite Plate",
     "price": 550,
     "mrp": 999,
-    "url": "https://astroaarambh.store/products/virgo-zodiac-metal-bracelet-with-free-raw-selenite-plate",
-    "rating": 4.8,
-    "reviews": 24,
+    "url": "https://astroaarambh.store/products/libra-zodiac-metal-bracelet-with-free-raw-selenite-plate",
+    "rating": 4.6,
+    "reviews": 9,
     "category": "zodiac-bracelet",
     "benefits": [
-      "Improves Focus & Decision-Making",
-      "Provides Protection & Emotional Stability",
-      "Supports Growth & Prosperity",
-      "Promotes Balance, Well-Being & Positive Energy"
+      "Brings Balance & Harmony",
+      "Enhances Decision-Making & Clarity",
+      "Supports Financial Stability",
+      "Promotes Peace & Positive Energy"
     ],
-    "stones": [
-      "Carnelian: boosts confidence, motivation & creativity",
-      "Milky Quartz: enhances clarity, calmness & focus"
-    ],
+    "stones": [],
     "keywords": [
-      "Virgo bracelet",
-      "Virgo zodiac bracelet",
-      "Kanya rashi bracelet",
+      "Libra bracelet",
+      "Libra zodiac bracelet",
+      "Tula rashi bracelet",
       "zodiac metal bracelet",
       "selenite plate",
-      "birthday gift for Virgo zodiac",
-      "Virgo season Aug 23 - Sep 22"
+      "birthday gift for Libra zodiac",
+      "Libra season Sep 23 - Oct 22"
     ],
     "hashtags": [
-      "virgo",
-      "virgozodiac",
-      "virgoseason",
-      "virgobracelet",
-      "kanyarashi",
+      "libra",
+      "librazodiac",
+      "libraseason",
+      "librabracelet",
+      "tularashi",
       "zodiacbracelet",
       "zodiacsigns",
       "horoscope",
