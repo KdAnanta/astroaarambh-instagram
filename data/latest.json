@@ -1,87 +1,87 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "account_id": "17841422351662463",
   "stories": [
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-04/story-1-minimal-money-magnet-ladies-purse.jpg",
-      "slug": "money-magnet-ladies-purse",
-      "name": "Money Magnet Wallet for Women | Emerald Green | 808 520 741",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-05/story-1-checklist-dark-green-gold-detail-women-s-success-leather-wal.jpg",
+      "slug": "dark-green-gold-detail-women-s-success-leather-wallet",
+      "name": "Dark Green Gold-Detail Women’s Success Leather Wallet",
       "price": 490,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/money-magnet-ladies-purse",
-      "design": "minimal:2"
+      "mrp": 750,
+      "url": "https://astroaarambh.store/products/dark-green-gold-detail-women-s-success-leather-wallet",
+      "design": "checklist:0"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-04/story-2-cosmic-cancer-zodiac-bracelet.jpg",
-      "slug": "cancer-zodiac-bracelet",
-      "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
-      "price": 450,
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-05/story-2-magazine-7-horses-on-raw-pyrite-frame.jpg",
+      "slug": "7-horses-on-raw-pyrite-frame",
+      "name": "7 Horses in Raw Pyrite Frame for Career Success",
+      "price": 301,
       "mrp": 700,
-      "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
-      "design": "cosmic:1"
+      "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
+      "design": "magazine:2"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-04/story-3-polaroid-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-05/story-3-polaroid-dark-green-zibu-wealth-symbol-womens-sling-bag.jpg",
+      "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
+      "name": "Dark Green Zibu Wealth Symbol Women’s Sling Bag",
+      "price": 800,
+      "mrp": 1250,
+      "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
+      "design": "polaroid:2"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-05/story-4-arch-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
       "slug": "money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
       "name": "Prosperity Boosting Pyrite Pyramid",
       "price": 450,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-      "design": "polaroid:0"
+      "design": "arch:1"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-04/story-4-boldsale-pyrite-lapis-peacock-frame-capsule-shape.jpg",
-      "slug": "pyrite-lapis-peacock-frame-capsule-shape",
-      "name": "Pyrite Peacock Frame for Prosperity and Protection",
-      "price": 701,
-      "mrp": 1200,
-      "url": "https://astroaarambh.store/products/pyrite-lapis-peacock-frame-capsule-shape",
-      "design": "boldsale:1"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-04/story-5-editorial-money-magnet-gents-wallet.jpg",
-      "slug": "money-magnet-gents-wallet",
-      "name": "Money Magnet Wallet for Men | Forest Green Wealth Wallet",
-      "price": 400,
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-05/story-5-glass-cancer-zodiac-bracelet.jpg",
+      "slug": "cancer-zodiac-bracelet",
+      "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
+      "price": 450,
       "mrp": 700,
-      "url": "https://astroaarambh.store/products/money-magnet-gents-wallet",
-      "design": "editorial:0"
+      "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
+      "design": "glass:0"
     }
   ],
   "post": {
-    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-04/post-aquarius-mental-clarity-bracelet.jpg",
+    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-05/post-pisces-zodiac-bracelet-in-gold-and-green.jpg",
     "source": "ready-made",
-    "file": "Aquarius Mental Clarity Bracelet.png",
-    "slug": "aquarius-zodiac-metal-bracelet-with-free-raw-selenite-plate",
-    "name": "Aquarius (कुंभ राशि) Metal Zodiac Bracelet for Mental Clarity with Free Selenite Plate",
+    "file": "Pisces Zodiac Bracelet in Gold and Green.png",
+    "slug": "pisces-metal-zodiac-bracelet-with-raw-selenite-plate",
+    "name": "Pisces (मीन राशि) Metal Zodiac Bracelet with Raw Selenite Plate",
     "price": 550,
     "mrp": 999,
-    "url": "https://astroaarambh.store/products/aquarius-zodiac-metal-bracelet-with-free-raw-selenite-plate",
+    "url": "https://astroaarambh.store/products/pisces-metal-zodiac-bracelet-with-raw-selenite-plate",
     "rating": 4.8,
-    "reviews": 19,
+    "reviews": 18,
     "category": "zodiac-bracelet",
     "benefits": [
-      "Enhances Mental Clarity",
-      "Promotes Focus & Calmness",
-      "Supports Growth & New Opportunities",
-      "Brings Stability & Positive Energy"
+      "Enhances Intuition & Spiritual Growth",
+      "Brings Emotional Balance",
+      "Attracts Wealth & Opportunities",
+      "Supports Focus & Goal Achievement"
     ],
     "stones": [],
     "keywords": [
-      "Aquarius bracelet",
-      "Aquarius zodiac bracelet",
-      "Kumbh rashi bracelet",
+      "Pisces bracelet",
+      "Pisces zodiac bracelet",
+      "Meen rashi bracelet",
       "zodiac metal bracelet",
       "selenite plate",
-      "birthday gift for Aquarius zodiac",
-      "Aquarius season Jan 20 - Feb 18"
+      "birthday gift for Pisces zodiac",
+      "Pisces season Feb 19 - Mar 20"
     ],
     "hashtags": [
-      "aquarius",
-      "aquariuszodiac",
-      "aquariusseason",
-      "aquariusbracelet",
-      "kumbhrashi",
+      "pisces",
+      "pisceszodiac",
+      "piscesseason",
+      "piscesbracelet",
+      "meenrashi",
       "zodiacbracelet",
       "zodiacsigns",
       "horoscope",
