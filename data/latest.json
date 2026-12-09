@@ -1,91 +1,90 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "account_id": "17841422351662463",
   "stories": [
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-09/story-1-magazine-7-horses-on-raw-pyrite-frame.jpg",
-      "slug": "7-horses-on-raw-pyrite-frame",
-      "name": "7 Horses in Raw Pyrite Frame for Career Success",
-      "price": 301,
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-10/story-1-boldsale-money-magnet-ladies-purse.jpg",
+      "slug": "money-magnet-ladies-purse",
+      "name": "Money Magnet Wallet for Women | Emerald Green | 808 520 741",
+      "price": 490,
       "mrp": 700,
-      "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
-      "design": "magazine:1"
+      "url": "https://astroaarambh.store/products/money-magnet-ladies-purse",
+      "design": "boldsale:1"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-09/story-2-arch-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-10/story-2-arch-money-magnet-gents-wallet.jpg",
+      "slug": "money-magnet-gents-wallet",
+      "name": "Money Magnet Wallet for Men | Forest Green Wealth Wallet",
+      "price": 400,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/money-magnet-gents-wallet",
+      "design": "arch:1"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-10/story-3-glass-pyrite-lapis-peacock-frame-capsule-shape.jpg",
+      "slug": "pyrite-lapis-peacock-frame-capsule-shape",
+      "name": "Pyrite Peacock Frame for Prosperity and Protection",
+      "price": 701,
+      "mrp": 1200,
+      "url": "https://astroaarambh.store/products/pyrite-lapis-peacock-frame-capsule-shape",
+      "design": "glass:0"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-10/story-4-editorial-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
       "slug": "money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
       "name": "Prosperity Boosting Pyrite Pyramid",
       "price": 450,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-      "design": "arch:0"
+      "design": "editorial:0"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-09/story-3-minimal-cancer-zodiac-bracelet.jpg",
-      "slug": "cancer-zodiac-bracelet",
-      "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
-      "price": 450,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
-      "design": "minimal:2"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-09/story-4-checklist-dark-green-gold-detail-women-s-success-leather-wal.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-10/story-5-cosmic-dark-green-gold-detail-women-s-success-leather-wal.jpg",
       "slug": "dark-green-gold-detail-women-s-success-leather-wallet",
       "name": "Dark Green Gold-Detail Women’s Success Leather Wallet",
       "price": 490,
       "mrp": 750,
       "url": "https://astroaarambh.store/products/dark-green-gold-detail-women-s-success-leather-wallet",
-      "design": "checklist:1"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-09/story-5-polaroid-dark-green-zibu-wealth-symbol-womens-sling-bag.jpg",
-      "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "name": "Dark Green Zibu Wealth Symbol Women’s Sling Bag",
-      "price": 800,
-      "mrp": 1250,
-      "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "design": "polaroid:2"
+      "design": "cosmic:1"
     }
   ],
   "post": {
-    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-09/post-prosperity-boosting-pyrite-pyramid-1.jpg",
+    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-10/post-dark-green-success-leather-wallet.jpg",
     "source": "ready-made",
-    "file": "Prosperity Boosting Pyrite Pyramid (1).png",
-    "slug": "money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-    "name": "Prosperity Boosting Pyrite Pyramid",
-    "price": 450,
-    "mrp": 700,
-    "url": "https://astroaarambh.store/products/money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-    "rating": 4.6,
+    "file": "Dark Green Success Leather Wallet.png",
+    "slug": "dark-green-gold-detail-women-s-success-leather-wallet",
+    "name": "Dark Green Gold-Detail Women's Success Leather Wallet",
+    "price": 490,
+    "mrp": 750,
+    "url": "https://astroaarambh.store/products/dark-green-gold-detail-women-s-success-leather-wallet",
+    "rating": 4.4,
     "reviews": 5,
-    "category": "pyrite",
+    "category": "wallet",
     "benefits": [
-      "Attracts Wealth & Abundance",
-      "Boosts Career Growth",
-      "Enhances Financial Stability",
-      "Brings Success & Opportunities"
+      "Attracts Success & Growth",
+      "Supports Financial Stability",
+      "Enhances Career Opportunities",
+      "Brings Confidence & Prosperity"
     ],
     "stones": [],
     "keywords": [
-      "pyrite pyramid",
-      "money magnet pyramid",
-      "vastu for wealth",
-      "pyrite crystal",
-      "office desk vastu",
-      "selenite plate"
+      "success wallet for women",
+      "leather wallet for women",
+      "lucky wallet",
+      "career success",
+      "gift for her"
     ],
     "hashtags": [
-      "pyrite",
-      "pyritepyramid",
-      "moneymagnet",
-      "vastu",
-      "vastutips",
-      "crystalhealing",
-      "crystals",
+      "successwallet",
+      "womenswallet",
+      "leatherwallet",
+      "luckywallet",
+      "successmindset",
       "wealthattraction",
-      "abundance",
-      "officedecor"
+      "manifestation",
+      "giftforher",
+      "womenempowerment",
+      "abundance"
     ]
   },
   "missing_photos": [],
