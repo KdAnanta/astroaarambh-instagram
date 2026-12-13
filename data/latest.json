@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "account_id": "17841422351662463",
   "stories": [
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-13/story-1-polaroid-dark-green-zibu-wealth-symbol-womens-sling-bag.jpg",
-      "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "name": "Dark Green Zibu Wealth Symbol Women's Sling Bag",
-      "price": 800,
-      "mrp": 1250,
-      "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "design": "polaroid:0"
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-1-editorial-cancer-zodiac-bracelet.jpg",
+      "slug": "cancer-zodiac-bracelet",
+      "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
+      "price": 450,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
+      "design": "editorial:2"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-13/story-2-checklist-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-2-arch-money-magnet-gents-wallet.jpg",
+      "slug": "money-magnet-gents-wallet",
+      "name": "Money Magnet Wallet for Men | Forest Green Wealth Wallet",
+      "price": 400,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/money-magnet-gents-wallet",
+      "design": "arch:0"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-3-cosmic-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
       "slug": "money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
       "name": "Prosperity Boosting Pyrite Pyramid",
       "price": 450,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-      "design": "checklist:2"
+      "design": "cosmic:1"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-13/story-3-minimal-7-horses-on-raw-pyrite-frame.jpg",
-      "slug": "7-horses-on-raw-pyrite-frame",
-      "name": "7 Horses in Raw Pyrite Frame for Career Success",
-      "price": 401,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
-      "design": "minimal:2"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-13/story-4-magazine-pyrite-lapis-peacock-frame-capsule-shape.jpg",
-      "slug": "pyrite-lapis-peacock-frame-capsule-shape",
-      "name": "Pyrite Peacock Frame for Prosperity and Protection",
-      "price": 701,
-      "mrp": 1200,
-      "url": "https://astroaarambh.store/products/pyrite-lapis-peacock-frame-capsule-shape",
-      "design": "magazine:0"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-13/story-5-cosmic-money-magnet-ladies-purse.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-4-boldsale-money-magnet-ladies-purse.jpg",
       "slug": "money-magnet-ladies-purse",
       "name": "Money Magnet Wallet for Women | Emerald Green | 808 520 741",
       "price": 490,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/money-magnet-ladies-purse",
-      "design": "cosmic:0"
+      "design": "boldsale:0"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-5-glass-dark-green-zibu-wealth-symbol-womens-sling-bag.jpg",
+      "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
+      "name": "Dark Green Zibu Wealth Symbol Women's Sling Bag",
+      "price": 800,
+      "mrp": 1250,
+      "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
+      "design": "glass:1"
     }
   ],
   "post": {
-    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-13/post-gemini-generated-image-dtw3nmdtw3nmdtw3.jpg",
+    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/post-7-horses-pyrite-frame-on-marble.jpg",
     "source": "ready-made",
-    "file": "Gemini_Generated_Image_dtw3nmdtw3nmdtw3.png",
-    "slug": "pyrite-lapis-peacock-frame-capsule-shape",
-    "name": "Pyrite Peacock Frame for Prosperity and Protection",
-    "price": 701,
-    "mrp": 1200,
-    "url": "https://astroaarambh.store/products/pyrite-lapis-peacock-frame-capsule-shape",
-    "rating": 4.6,
-    "reviews": 5,
+    "file": "7 Horses Pyrite Frame on Marble.png",
+    "slug": "7-horses-on-raw-pyrite-frame",
+    "name": "7 Horses in Raw Pyrite Frame for Career Success",
+    "price": 301,
+    "mrp": 700,
+    "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
+    "rating": 4.7,
+    "reviews": 23,
     "category": "frame",
     "benefits": [
-      "Attracts Wealth & Prosperity",
-      "Enhances Protection & Positive Energy",
-      "Promotes Growth, Success & Good Luck",
-      "Brings Stability & Abundance"
+      "Career Growth",
+      "Professional Success",
+      "Goal Achievement",
+      "Stability & Recognition"
     ],
     "stones": [],
     "keywords": [
-      "pyrite peacock frame",
-      "vastu frame for home",
-      "peacock painting vastu",
-      "lapis lazuli",
-      "home decor for prosperity",
-      "housewarming gift"
+      "7 horses frame",
+      "seven running horses vastu",
+      "pyrite frame",
+      "vastu for career",
+      "office vastu",
+      "promotion and success"
     ],
     "hashtags": [
+      "7horses",
+      "sevenhorses",
       "pyriteframe",
-      "peacock",
+      "vastuforcareer",
+      "careergrowth",
       "vastu",
-      "vastudecor",
-      "vastushastra",
-      "homedecor",
-      "homedecorindia",
-      "lapislazuli",
-      "housewarminggift",
-      "prosperity"
+      "vastutips",
+      "officedecor",
+      "success",
+      "motivation"
     ]
   },
   "missing_photos": [
