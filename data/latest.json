@@ -1,91 +1,90 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "account_id": "17841422351662463",
   "stories": [
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-1-editorial-cancer-zodiac-bracelet.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-15/story-1-polaroid-7-horses-on-raw-pyrite-frame.jpg",
+      "slug": "7-horses-on-raw-pyrite-frame",
+      "name": "7 Horses in Raw Pyrite Frame for Career Success",
+      "price": 401,
+      "mrp": 700,
+      "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
+      "design": "polaroid:2"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-15/story-2-boldsale-pyrite-lapis-peacock-frame-capsule-shape.jpg",
+      "slug": "pyrite-lapis-peacock-frame-capsule-shape",
+      "name": "Pyrite Peacock Frame for Prosperity and Protection",
+      "price": 701,
+      "mrp": 1200,
+      "url": "https://astroaarambh.store/products/pyrite-lapis-peacock-frame-capsule-shape",
+      "design": "boldsale:1"
+    },
+    {
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-15/story-3-magazine-cancer-zodiac-bracelet.jpg",
       "slug": "cancer-zodiac-bracelet",
       "name": "Cancer (कर्क राशि) Zodiac Howlite & Milky Quartz Healing Bracelet",
       "price": 450,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/cancer-zodiac-bracelet",
-      "design": "editorial:2"
+      "design": "magazine:1"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-2-arch-money-magnet-gents-wallet.jpg",
-      "slug": "money-magnet-gents-wallet",
-      "name": "Money Magnet Wallet for Men | Forest Green Wealth Wallet",
-      "price": 400,
-      "mrp": 700,
-      "url": "https://astroaarambh.store/products/money-magnet-gents-wallet",
-      "design": "arch:0"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-3-cosmic-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-15/story-4-minimal-money-magnet-pyrite-pyramid-with-free-square-raw-s.jpg",
       "slug": "money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
       "name": "Prosperity Boosting Pyrite Pyramid",
       "price": 450,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/money-magnet-pyrite-pyramid-with-free-square-raw-selenite-plate-mhx6",
-      "design": "cosmic:1"
+      "design": "minimal:1"
     },
     {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-4-boldsale-money-magnet-ladies-purse.jpg",
+      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-15/story-5-checklist-money-magnet-ladies-purse.jpg",
       "slug": "money-magnet-ladies-purse",
       "name": "Money Magnet Wallet for Women | Emerald Green | 808 520 741",
       "price": 490,
       "mrp": 700,
       "url": "https://astroaarambh.store/products/money-magnet-ladies-purse",
-      "design": "boldsale:0"
-    },
-    {
-      "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/story-5-glass-dark-green-zibu-wealth-symbol-womens-sling-bag.jpg",
-      "slug": "dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "name": "Dark Green Zibu Wealth Symbol Women's Sling Bag",
-      "price": 800,
-      "mrp": 1250,
-      "url": "https://astroaarambh.store/products/dark-green-zibu-wealth-symbol-womens-sling-bag",
-      "design": "glass:1"
+      "design": "checklist:1"
     }
   ],
   "post": {
-    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-14/post-7-horses-pyrite-frame-on-marble.jpg",
+    "image_url": "https://raw.githubusercontent.com/KdAnanta/astroaarambh-instagram/main/out/2026-12-15/post-money-magnet-wallet-showcasee.jpg",
     "source": "ready-made",
-    "file": "7 Horses Pyrite Frame on Marble.png",
-    "slug": "7-horses-on-raw-pyrite-frame",
-    "name": "7 Horses in Raw Pyrite Frame for Career Success",
-    "price": 301,
+    "file": "Money Magnet Wallet Showcasee.png",
+    "slug": "money-magnet-ladies-purse",
+    "name": "Money Magnet Wallet for Women | Emerald Green | 808 520 741",
+    "price": 490,
     "mrp": 700,
-    "url": "https://astroaarambh.store/products/7-horses-on-raw-pyrite-frame",
+    "url": "https://astroaarambh.store/products/money-magnet-ladies-purse",
     "rating": 4.7,
-    "reviews": 23,
-    "category": "frame",
+    "reviews": 7,
+    "category": "wallet",
     "benefits": [
-      "Career Growth",
-      "Professional Success",
-      "Goal Achievement",
-      "Stability & Recognition"
+      "Attracts Money Flow",
+      "Enhances Financial Luck",
+      "Supports Career & Income Growth",
+      "Brings Abundance & Prosperity"
     ],
     "stones": [],
     "keywords": [
-      "7 horses frame",
-      "seven running horses vastu",
-      "pyrite frame",
-      "vastu for career",
-      "office vastu",
-      "promotion and success"
+      "money magnet wallet for women",
+      "lucky wallet for women",
+      "808 520 741 switchword",
+      "emerald green wallet",
+      "gift for her"
     ],
     "hashtags": [
-      "7horses",
-      "sevenhorses",
-      "pyriteframe",
-      "vastuforcareer",
-      "careergrowth",
-      "vastu",
-      "vastutips",
-      "officedecor",
-      "success",
-      "motivation"
+      "moneymagnet",
+      "womenswallet",
+      "luckywallet",
+      "808520741",
+      "switchwords",
+      "wealthattraction",
+      "lawofattraction",
+      "manifestation",
+      "giftforher",
+      "abundance"
     ]
   },
   "missing_photos": [
